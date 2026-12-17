@@ -3,7 +3,7 @@
 
 package:
   name: r-ddrtree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c7284c89fb7bdd0b584965f00d1889d52a75d9d19405be680c92dce5b3c3df25
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
